@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="71afe0dd-e300-4fd1-82ff-650be82155ca" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/PythonProject.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/.env.example" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/alembic.ini" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/api/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/api/v1/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/api/v1/endpoints/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/api/v1/endpoints/auth.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/api/v1/endpoints/candidates.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/api/v1/endpoints/interviews.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/api/v1/endpoints/transcripts.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/api/v1/endpoints/users.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/api/v1/endpoints/websockets.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/api/v1/routers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/core/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/core/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/core/exceptions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/core/logging.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/core/security.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/crud/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/crud/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/crud/candidate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/crud/interview.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/crud/interview_question.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/crud/interview_report.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/crud/interview_score.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/crud/transcript.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/crud/user.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/db/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/db/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/db/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/db/migrations/env.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/db/migrations/script.py.mako" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/db/migrations/versions/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/db/session.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/dependencies.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/models/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/models/candidate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/models/interview.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/models/interview_question.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/models/interview_report.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/models/interview_score.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/models/transcript.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/models/user.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/ai_agent.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/candidate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/interview.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/interview_agent/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/interview_agent/answer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/interview_agent/candidate_profile.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/interview_agent/evaluation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/interview_agent/interview_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/interview_agent/interview_recommendation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/interview_agent/prompt.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/interview_agent/question.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/interview_agent/websocket_messages.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/interview_question.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/interview_report.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/interview_score.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/token.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/transcript.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/schemas/user.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/ai_agent_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/audit_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/auth_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/candidate_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/interview_agent/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/interview_agent/answer_analyzer_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/interview_agent/candidate_profiler_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/interview_agent/follow_up_question_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/interview_agent/interview_state_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/interview_agent/llm_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/interview_agent/question_generator_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/interview_agent/report_generator_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/interview_agent/scoring_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/interview_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/question_bank_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/realtime_transcript_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/report_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/services/user_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/app/ws.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/interview_engine.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/nginx/nginx.conf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/scoring_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/tests/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/tests/unit/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/tests/unit/interview_agent/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/tests/unit/interview_agent/test_answer_analyzer_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/tests/unit/interview_agent/test_candidate_profiler_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/tests/unit/interview_agent/test_follow_up_question_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/tests/unit/interview_agent/test_interview_state_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/tests/unit/interview_agent/test_llm_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/tests/unit/interview_agent/test_question_generator_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/tests/unit/interview_agent/test_report_generator_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/tests/unit/interview_agent/test_scoring_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/text_to_speech_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai-interviewer/backend/transcript_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/Admin/PycharmProjects/PythonProject" value="3FPzKtCbZyzQvGjTqZEdPLycZ1Q" />
+    </persistenceIdMap>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FPzKtCbZyzQvGjTqZEdPLycZ1Q" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-024ed6589d45-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.23567.174" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="71afe0dd-e300-4fd1-82ff-650be82155ca" name="Changes" comment="" />
+      <created>1781991432059</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1781991432059</updated>
+      <workItem from="1781991433142" duration="6447000" />
+      <workItem from="1782047471346" duration="2954000" />
+      <workItem from="1782206457544" duration="4114000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

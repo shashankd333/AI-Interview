@@ -1,0 +1,94 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: ai_interviewer_db
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports: # <--- ADDED THIS SECTION
+      - "5432:5432" # <--- Maps host port 5432 to container port 5432
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: ai_interviewer_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ai_interviewer_backend
+    # Command is now handled by the Dockerfile's CMD, which uses Gunicorn
+    volumes:
+      - ./app:/app/app # Mount only the app directory for production, not the whole backend folder
+      - ./app/static/audio:/app/app/static/audio # Persist generated audio files
+      - ./models/piper:/app/models/piper # NEW: Mount for Piper TTS models
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      ASYNC_DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      REDIS_URL: redis://redis:6379/0
+      SECRET_KEY: ${SECRET_KEY}
+      ACCESS_TOKEN_EXPIRE_MINUTES: ${ACCESS_TOKEN_EXPIRE_MINUTES}
+      BACKEND_CORS_ORIGINS: ${BACKEND_CORS_ORIGINS}
+      LOG_LEVEL: ${LOG_LEVEL}
+      PIPER_MODEL_PATH: ${PIPER_MODEL_PATH}
+      PIPER_CONFIG_PATH: ${PIPER_CONFIG_PATH}
+      WHISPER_MODEL_SIZE: ${WHISPER_MODEL_SIZE}
+      WHISPER_DEVICE: ${WHISPER_DEVICE}
+      WHISPER_COMPUTE_TYPE: ${WHISPER_COMPUTE_TYPE}
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+      WEB_CONCURRENCY: ${WEB_CONCURRENCY}
+      UVICORN_WORKERS: ${UVICORN_WORKERS}
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  nginx:
+    image: nginx:alpine
+    container_name: ai_interviewer_nginx
+    ports:
+      - "80:80" # Expose Nginx on port 80
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./app/static:/app/static:ro # Serve static files directly from Nginx
+    depends_on:
+      - backend
+
+  alembic:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ai_interviewer_alembic
+    command: ["alembic", "-c", "alembic.ini", "upgrade", "head"]
+    volumes:
+      - .:/app
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      ASYNC_DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
+  redis_data:
